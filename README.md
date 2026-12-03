@@ -48,7 +48,7 @@ logged whenever a run falls back from the live read.
   the detections are picked up again on the next run.
 - An existing `firms_rep` type is left as it is. Its schema should include `confidence`, `frp`, `bright_ti4`,
   `bright_ti5`, `scan`, `track`, `reported_latitude` and `reported_longitude`.
-- The spatial feature group dropdown is filled by the EarthRanger integration's `list_spatial_feature_groups`
+- The spatial feature group dropdown is filled by the EarthRanger integration's `list_feature_groups`
   reference action. Without it, type the feature group's id.
 
 ## What is sent

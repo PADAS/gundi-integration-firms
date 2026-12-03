@@ -244,14 +244,14 @@ class PullFireDetectionsConfig(PullActionConfiguration):
 
     @classmethod
     def ui_schema(cls, *args, **kwargs):
-        """Feed the group field from the EarthRanger destination's `list_spatial_feature_groups` reference action.
+        """Feed the group field from the EarthRanger destination's `list_feature_groups` reference action.
 
         Deliberately no ui:widget: portals without reference support, and integrations with no destination yet,
         keep a plain text input that takes a group id.
         """
         base = super().ui_schema(*args, **kwargs)
         base.setdefault("spatial_feature_group", {})["gundi:reference"] = {
-            "action": "list_spatial_feature_groups",
+            "action": "list_feature_groups",
             "target": "destination",
             "params": {},
             "allow_free_text": True,
