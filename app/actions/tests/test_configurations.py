@@ -95,7 +95,7 @@ def test_region_dropdown_lists_all_regions():
 def test_ui_schema_reference_and_widget():
     ui = PullFireDetectionsConfig.ui_schema()
     assert ui["spatial_feature_group"]["gundi:reference"] == {
-        "action": "list_spatial_feature_groups",
+        "action": "list_feature_groups",
         "target": "destination",
         "params": {},
         "allow_free_text": True,
