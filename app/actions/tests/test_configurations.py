@@ -201,3 +201,9 @@ def test_a_shorter_alert_window_saved_earlier_is_read_as_six_hours(hours):
 
 def test_the_portal_form_offers_no_alert_window_under_six_hours():
     assert PullFireDetectionsConfig.schema()["properties"]["alert_window_hours"]["minimum"] == 6
+
+
+def test_type_description_defaults_to_the_portal_text():
+    from app import settings
+
+    assert settings.INTEGRATION_TYPE_DESCRIPTION == "Satellite active fire detections from MODIS and VIIRS."
